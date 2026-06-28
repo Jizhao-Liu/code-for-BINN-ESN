@@ -1,0 +1,10 @@
+{
+    "num_channels_base": 59,
+    "kernel_size": 3,
+    "lr": 0.005143300473099158,
+    "batch_size": 90,
+    "dropout": 0.3390224820854947,
+    "seq_len": 31,
+    "seed": 4,
+    "search_time_seconds": 14218.684114217758
+}

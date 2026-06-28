@@ -1,0 +1,17 @@
+{
+    "res_size": 700,
+    "input_scale": 2.0,
+    "sparsity": 0.5,
+    "spectral_radius": 0.1,
+    "alpha_f": 0.99,
+    "alpha_l": 0.99,
+    "alpha_e": 0.99,
+    "beta": 1.0,
+    "V_F": 1.0,
+    "V_L": 0.001,
+    "V_E": 1.0,
+    "a": 1.0,
+    "reg": 0.01,
+    "seed": 1,
+    "search_time_seconds": 935.7721512317657
+}

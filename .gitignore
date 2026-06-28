@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime logs and crash dumps
+*.log
+core
+core.*
+
+# Local serialized artifacts not used by the released workflow
+*.joblib
+*.pkl
+*.pickle
+
+# Generated figures
+image/
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Temporary local files
+*.tmp
+*.bak
+*.old

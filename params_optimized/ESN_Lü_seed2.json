@@ -1,0 +1,10 @@
+{
+    "res_size": 1500,
+    "input_scale": 0.5175827017456897,
+    "sparsity": 0.05,
+    "spectral_radius": 0.1,
+    "a": 0.6961716869938712,
+    "reg": 0.01,
+    "seed": 2,
+    "search_time_seconds": 863.9660131931305
+}

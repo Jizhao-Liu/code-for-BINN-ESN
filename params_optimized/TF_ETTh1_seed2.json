@@ -1,0 +1,10 @@
+{
+    "feature_size": 16,
+    "num_layers": 1,
+    "lr": 0.0014544360503782516,
+    "batch_size": 32,
+    "dropout": 0.1,
+    "seq_len": 20,
+    "seed": 2,
+    "search_time_seconds": 796.6717190742493
+}
